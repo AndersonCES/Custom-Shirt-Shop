@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Shirt Builder</title>
+    <link rel="stylesheet" href="commerce.css">
+    <script src="commerce.js"></script>
+</head>
+<body>
+
+    <main class="container">
+        <fieldset class="design-options">
+            <legend class="fieldset-legend">Craft Your Perfect Shirt</legend>
+
+            <div class="shirt-selection">
+                <label class="section-title">Select Your Shirt Style:</label>
+                <div class="shirt-items">
+                    <div class="shirt-item">
+                        <img src="tshirt.jpg" alt="T-Shirt">
+                        <input type="radio" name="shirt" id="tshirt" value="T-Shirt">
+                        <label for="tshirt">T-Shirt (RM 20)</label>
+                    </div>
+                    <div class="shirt-item">
+                        <img src="polo.png" alt="Polo Shirt">
+                        <input type="radio" name="shirt" id="poloshirt" value="Polo Shirt">
+                        <label for="poloshirt">Polo Shirt (RM 25)</label>
+                    </div>
+                    <div class="shirt-item">
+                        <img src="collared.jpg" alt="Collared Shirt">
+                        <input type="radio" name="shirt" id="collaredshirt" value="Collared Shirt">
+                        <label for="collaredshirt">Collared Shirt (RM 35)</label>
+                    </div>
+                    <div class="shirt-item">
+                        <img src="hoodie.jpg" alt="Hoodie">
+                        <input type="radio" name="shirt" id="hoodie" value="Hoodie">
+                        <label for="hoodie">Hoodie (RM 75)</label>
+                    </div>
+                </div>
+            </div>
+
+            <div id="designSelectionContainer">
+                <div class="design-selection">
+                    <label class="section-title">Choose Your Design:</label>
+                    <div class="design-previews">
+                        <div class="design-preview-item">
+                            <img src="design1.jpg" alt="Design 1" class="design-preview" data-hover-color="#e6e6cf">
+                            <span>Design 1</span>
+                        </div>
+                        <div class="design-preview-item">
+                            <img src="design2.jpg" alt="Design 2" class="design-preview" data-hover-color="#cbcbff">
+                            <span>Design 2</span>
+                        </div>
+                        <div class="design-preview-item">
+                            <img src="design3.jpg" alt="Design 3" class="design-preview" data-hover-color="#d1e9ff">
+                            <span>Design 3</span>
+                        </div>
+                        <div class="design-preview-item sold-out-item">
+                            <img src="design4.jpg" alt="Design 4" class="design-preview sold-out" data-hover-color="#ffcbc5">
+                            <span>Design 4 - SOLD OUT</span>
+                        </div>
+                        <div class="design-preview-item">
+                            <img src="design5.jpg" alt="Design 5" class="design-preview" data-hover-color="#beffdf">
+                            <span>Design 5</span>
+                        </div>
+                        <div class="design-preview-item">
+                            <img src="design6.jpg" alt="Design 6" class="design-preview" data-hover-color="#c9dcdc">
+                            <span>Design 6</span>
+                        </div>
+                    </div>
+
+                    <label for="design" class="select-label">Select a design from the dropdown:</label>
+                    <select name="design" id="design">
+                        <option disabled selected value="Select a design..">Select a design...</option>
+                        <option value="design1">Design 1 (RM 50)</option>
+                        <option value="design2">Design 2 (RM 50)</option>
+                        <option value="design3">Design 3 (RM 50)</option>
+                        <option value="design4" disabled>Design 4 (RM 100) - SOLD OUT</option>
+                        <option value="design5">Design 5 (RM 100)</option>
+                        <option value="design6">Design 6 (RM 100)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div id="addOnsContainer">
+                <div class="add-ons">
+                    <label class="section-title">Enhance Your Order:</label>
+                    <div class="addon-item">
+                        <input type="checkbox" name="embroidery" id="embroidery">
+                        <label for="embroidery">Include Embroidery (RM 10)</label>
+                    </div>
+                    <div class="addon-item">
+                        <input type="checkbox" name="logo" id="logo">
+                        <label for="logo">Include Custom Logo (RM 30)</label>
+                        <input type="file" name="logo-upload" id="logo-upload" accept="image/*">
+                    </div>
+                </div>
+            </div>
+        </fieldset>
+
+        <section class="cart-summary">
+            <h2 id="yourCart">Your Cart: RM 0.00</h2>
+            <div id="userSelectionsSummary" class="selection-details"></div>
+            <button type="button" name="proceedToPayment" id="proceedToPayment" class="btn-primary" style="display:none;">Proceed to Payment</button>
+            <h3 id="paymentDisplay" class="payment-message"></h3>
+        </section>
+    </main>
+
+</body>
+</html>
